@@ -2551,3 +2551,18 @@ no-op (the main search already scores them 0). Proving no smother harm of
 4% would need several hundred thousand games per arm, so no stalemate fix
 can meet the default rule: topic closed unless a new design acts at the
 promotion without touching knight lines.
+
+grid86 (complete; seed 116000; 16,000 per arm; SmotherSeekRule50): B (60)
+2.39 per 100, 24 stalemates, 35 draws (5 at the 400-ply cap), 0 losses;
+R80 2.38 (z -0.1), 35, 42 (6), 0; R90 2.47 (z +0.4), 38, 62 (17), 1. No
+gain: the extra construction time goes to stalled positions, which give
+draws and 400-ply caps, not smothers. Stays 60.
+
+Level survey (the user's idea: the rate may depend on the opponent's kind
+and level; Stockfish at UCI_Elo still searches and dodges short forcing
+lines, Maia does not search). Default 1.7, no arms. grid87: Stockfish 1320,
+1500, 1700, 1900, 2100, 2300, 2500, 2600 x2000; grid87b: Maia-3 1100-2300
+(step 200) x2000; grid87c: Maia-1 on lc0, 1100-1900 x1000 (own plan: the
+lc0 build has not run for a while); all 5+0.05, seed 117000. grid88 / 88c:
+the same levels at 3+2, 200 games each, seed 118000. Maia-3's Elo option
+accepts 0-5000 (maia3 uci.py), so every level is applied.
