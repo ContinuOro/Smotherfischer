@@ -2551,3 +2551,12 @@ no-op (the main search already scores them 0). Proving no smother harm of
 4% would need several hundred thousand games per arm, so no stalemate fix
 can meet the default rule: topic closed unless a new design acts at the
 promotion without touching knight lines.
+
+What ends construction (notes/scripts/construction_end.py, B arms of
+grid81-85, 63,267 won games): in 33% of the won games without a knight
+smother the 50-move counter reached SmotherSeekRule50 (60 half-moves), and
+81% of those then ended within 20 plies (median 4): construction switched
+off and the engine mated. Knight smothers keep arriving late (216 of 1,485
+more than 200 plies after +8). SmotherSeekRule50 was never tested. grid86 /
+86b: B (60) vs R80 vs R90, seed 116000, 16,000 per arm; read knight smothers
+and fifty-move draws.
