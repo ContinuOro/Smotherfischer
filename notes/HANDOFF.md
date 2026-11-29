@@ -2574,3 +2574,18 @@ lines, Maia does not search). Default 1.7, no arms. grid87: Stockfish 1320,
 lc0 build has not run for a while); all 5+0.05, seed 117000. grid88 / 88c:
 the same levels at 3+2, 200 games each, seed 118000. Maia-3's Elo option
 accepts 0-5000 (maia3 uci.py), so every level is applied.
+
+Level survey (complete; 1.7 default; knight smothers per 100 games). 5+0.05
+(2,000 games per level, Maia-1 1,000): Stockfish 1320 3.65, 1500 3.35,
+1700 2.20, 1900 1.80, 2100 1.40, 2300 1.25, 2500 1.30, 2600 0.70. Maia-3
+1100 4.00, 1300 3.45, 1500 2.50, 1700 2.70, 1900 2.40, 2100 1.80, 2300 2.10.
+Maia-1 (lc0) 1100 1.20, 1300 1.80, 1500 0.60, 1700 1.30, 1900 2.40. Win
+rate 99.5-100% everywhere; 2 losses in 37,000. 3+2 (200 per level; grid88
+returned 2,504 of 3,000, jobs succeeded with fewer games): Stockfish 6.9 /
+5.8 / 3.1 / 2.0 / 0.7 / 1.9 / 0.6 / 0.8 (1320-2600), Maia-3 6.5 / 4.0 /
+4.5 / 3.0 / 2.0 / 4.0 / 4.0 (1100-2300), Maia-1 1.0 / 1.5 / 0.0 / 2.0 /
+1.5; intervals about +-2 to 4. Reading: against Stockfish the rate falls
+five-fold from 1320 to 2600; Maia-3 falls only by half, so above about
+1900 Maia-3 gives clearly more smothers than Stockfish of the same level.
+Maia-1 gives the fewest of all: human-like engines differ a lot, so tests
+should use more than one.
